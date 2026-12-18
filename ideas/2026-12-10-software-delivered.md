@@ -1,17 +1,17 @@
 # Strip ideas: 2026-12-10 Software Delivered
 
-# Scripted twists
+## Scripted twists
 
 New lines written on the episode's themes, in the zone of the escalating-argument motorcycle-show memes: reusable reaction panels, each new line raising the stakes, ending with a twist. The expression each panel needs is in brackets, to feed the library.
 
-## A. Seatbelts ★
+### A. Seatbelts ★
 
 1. Tony: "When cars got faster, we added seatbelts and airbags." [explaining]
 2. Steve: "AI made our code four times faster." [serious]
 3. Bob: "So what did we add?" [curious]
 4. Steve: "A second change approval board." [deadpan stare]
 
-## B. 99% ★
+### B. 99% ★
 
 1. Bob: "Good news! Our deployment success rate is still 99%." [beaming]
 2. Steve: "And AI has us deploying four times as often." [nodding]
@@ -19,7 +19,7 @@ New lines written on the episode's themes, in the zone of the escalating-argumen
 4. Steve: "And four times the incidents." [flat]
 5. Bob: "Can AI write the incident reports?" [scratching head]
 
-## C. Unfinished work ★
+### C. Unfinished work ★
 
 1. Bob: "We can't merge to main. People will see our unfinished work!" [alarmed]
 2. Steve: "Wrap it in a feature flag." [calm]
@@ -27,7 +27,7 @@ New lines written on the episode's themes, in the zone of the escalating-argumen
 4. Steve, three years later: "What does NEW_CHECKOUT_FINAL_v2 do?" [squinting]
 5. Bob: "Nobody knows. Nobody dares turn it off." [haunted]
 
-## D. Slow down (the full motorcycle-show escalation)
+### D. Slow down (the full motorcycle-show escalation)
 
 1. Bob: "The last deployment broke. We're going quarterly!" [shouting]
 2. Steve: "Quarterly means three months of change in one go!" [pointing]
@@ -35,7 +35,7 @@ New lines written on the episode's themes, in the zone of the escalating-argumen
 4. Steve: "In staging? Staging is booked until March!" [exasperated]
 5. Tony: "So... we deploy in June?" [confused]
 
-## E. Forty pizzas
+### E. Forty pizzas
 
 1. Bob: "Big release tonight. I've ordered forty pizzas." [proud]
 2. Steve: "We flipped the flag at lunch." [casual]
@@ -43,13 +43,13 @@ New lines written on the episode's themes, in the zone of the escalating-argumen
 4. Steve: "Nothing happened." [shrug]
 5. Bob: "What do I do with forty pizzas?" [despair]
 
-## F. Strategy
+### F. Strategy
 
 1. Steve: "Blue-green. Canary. Red-black. Staging slots." [counting on fingers]
 2. Tony: "Which one do we use?" [interested]
 3. Bob: "Hope for the best." [smiling]
 
-## G. Zoom levels (pokes at the show itself)
+### G. Zoom levels (pokes at the show itself)
 
 1. Steve: "There's one thing that matters: fast feedback." [serious]
 2. Steve: "Under that are four things. Under those, 23 things." [pointing down]
@@ -57,21 +57,21 @@ New lines written on the episode's themes, in the zone of the escalating-argumen
 4. Bob: "Quarks, man." [deadpan]
 5. Tony: "Could we get some fast feedback on whether anyone's still listening?" [weary]
 
-## H. If it hurts
+### H. If it hurts
 
 1. Bob: "We should deploy several times a week." [enthusiastic]
 2. Tony: "Our last deployment took nine hours and an emergency fix!" [horrified]
 3. Steve: "If it hurts, do it more often." [wise]
 4. Tony: "My dentist says that about flossing." [suspicious]
 
-## I. Testing in production
+### I. Testing in production
 
 1. Bob: "Staging is booked by three teams until Friday." [apologetic]
 2. Steve: "Then I'll test in production." [defiant]
 3. Bob: "We call that progressive delivery now." [smug]
 4. Steve: "That's just production with optimism." [deadpan]
 
-# Real quotes
+## Real quotes
 
 Episode: four practices for modern software delivery (trunk-based development, feature flags, ephemeral environments, progressive delivery). Host Tony Kelly, with Bob Walker and Steve Fenton.
 
