@@ -1,0 +1,326 @@
+You know, I hope we're not getting down into the quark level.
+I mean, you talked about going all the way down.
+I mean, that's a bit much, man.
+Hello, everyone.
+Welcome to Software Delivered, where we delve into the topic of modern software delivery.
+I am your host, Tony Kelly, and I'm joined by our regulars, Mr. Bob Walker and Steve Fenton.
+This week, we are going to talk about four practices that we believe are now required for modern software delivery.
+And like most software teams on the planet, if you're increasing throughput right now, these are the things that we think you need to do it safely.
+And the analogy that I've heard, Steve, you've talked about in the past is a bit like, hey, when cars got faster, we added these things to them like seatbelts and airbags to make them safer as we went faster.
+Sure. So I think if anyone's been on the last few episodes, we've talked quite a bit about the 23 things.
+And now we're going to look at four.
+Steve, I'll start with you.
+What's happened to those other 19 things?
+So they're all still there.
+But what we're doing is we're looking at different zoom levels.
+I think when we introduced the 23 things, we kind of agreed that there was one thing overarching at all, which is like this high quality, timely feedback, which is what kind of powers the whole thing.
+So that's that's the real kind of top level view.
+There's one thing we're kind of like zooming in just a little bit now to look at four things that sit beneath that and that support that.
+And then you can keep zooming in, right?
+You can keep going down to more and more levels and you get to lower level capabilities.
+You can break those down even further.
+It's almost like you keep splitting things and you're like getting down to smaller and smaller pieces.
+It's like the atom is not the smallest thing because inside of it, there's these other things.
+So we're just zooming in a little bit further to four.
+This also is helpful because we were really trying to think hard about how you introduce 23 things to people and go, here you go.
+Here's 23 things.
+Good luck.
+And this is better, right?
+We can we've done the high quality, timely feedback.
+Now we go down one level, four more things.
+You know, I hope we're not getting down into the quark level.
+I mean, you talked about going all the way down.
+I mean, that's a bit much, man.
+It's good that we're starting with four as opposed to trying to introduce all 23 things.
+This feels like an appropriate zoom level, especially once we start getting into the actual thing, the four things we're going to be talking about.
+Because they all, honestly, they all intertwine with one another.
+And that's, that's the absolute key thing.
+It's not just, we're going to throw a whole bunch of crap at you and hope for the best.
+It's going to be very much of, hey, how can we present this to you in a very meaningful way?
+If I try to process that, my second terrible analogy of the episode is we have a map and we're zooming in and out.
+This high quality, frequent feedback is kind of country level.
+Today, we're kind of going down to state level.
+And then some point after this, we'll kind of go to cities and towns.
+We'll zoom in.
+Is that fair?
+Yeah.
+Okay.
+Let's start at state level.
+What are the four things?
+Yeah.
+Yeah.
+So we've teased you enough.
+So the four things are, it's like, this is an ongoing, just big tease to get to this point.
+No, the four things are trunk-based development, feature flags, ephemeral environments, and progressive delivery.
+Those are the kind of the four things that we think are the most important things that we need to be focused in on, especially when it comes to software delivery.
+Because when it's all said and done, a lot of the other concepts are pretty well known.
+Okay.
+I need to automate my deployments.
+I want to automate my tests.
+But these are the four things that, honestly, these are the things that we see when companies are adopting these practices.
+This is what truly takes them up to the next level.
+Yeah.
+And crucially, they kind of remove the objections to each other.
+So trunk-based development, lots of people object to that when you try and talk about it.
+They've got loads of reasons not to do it.
+You know, we don't want people to see our unfinished work.
+And so, bam, feature flags, right?
+You can now hide that work so that it's no longer an objection.
+It's no longer a reason to hold onto a branch for weeks or months, you know, and to accumulate all of that risk.
+So the idea behind these four is that they all support this idea of integrating frequently when it's super easy to do.
+We can still decide when users see stuff.
+They don't have to get it when we integrate and deploy that code.
+And also the feature flags give us loads of other benefits as well.
+And I think the most important thing also to remember is the reason why we're kind of really starting off with these four things is because all too often what we see with our customer base is that they will automate their deployments and get to the point of, hey, we're going from quarterly or monthly releases.
+Now we're getting down to weekly releases, maybe even get to the point where you're doing multiple releases to production a week.
+And honestly, at that point, most people, they kind of stop.
+They go, yep, we've hit a good point.
+We're done.
+We don't really need to worry about this problem.
+We quote unquote solve deployments.
+But with the rise of AI-assisted coding tools, it's a bit of a problem now because the frequency of deployments has substantially increased.
+So one of the most interesting things that I've read a long time ago is called the Idea Factory.
+It was all about the history of Bell Labs.
+And what Bell Labs really famously did is they invented the transistor amongst other things.
+And the reason why they did that is because of one reason.
+The volume of calls is always increasing.
+And we see this with our customer base.
+So I've been looking through all of our growing customers and seeing, hey, what are their deployments looking like?
+And for a long period of time, deployments were increasing by 1.15x to about 2.5x year over year.
+You look at the Bell curve.
+And recently, we've seen this increase quite substantially where now it's 1.2x, which doesn't sound like a lot.
+But now the upper end has shifted up to 3.5x and is getting closer and closer to 4x.
+And so that means the number of deployments that you're doing per day is increasing by 4x.
+And that's a huge problem because now you're talking about more deployments going through.
+And we need to be able to do this in a faster and a safer way.
+There's also an interesting angle to this where like trunk-based development, feature flags,
+ephemeral environments, progressive delivery, they're not new.
+They've kind of been there.
+People have been talking about them for quite some time.
+But there's such a craze at the moment with like AI creating all of this new stuff.
+And we're talking around the sort of how that's actually pushing change volume.
+Whereas these things have kind of maybe always been the answer,
+but people have looked at them as optional or things they didn't need a reach for.
+But the environment change is starting to push people towards like,
+you kind of need this now to do that volume of change sort of in a safer, less risky way.
+I think that's the interesting bit from my perspective at least.
+You're not wrong at all there because the volume of changes has increased quite substantially.
+Like I said, we're seeing kind of a hockey stick at the moment in terms of the number of deployments
+per day, but here's a crazy thing to kind of think about is that the deployment success rate,
+that's a fairly common metric, how successful are my deployments?
+You know, what's the percentage?
+If you're just maintaining that success rate, you are actually increasing your deployment failure rate.
+And what I mean by that, so imagine for a second that you had a success rate of 99%.
+And that means one failure out of every hundred.
+If you increase the number of deployments per day by 4x, this means now you have four failures per day
+instead of one failure a day.
+And that starts stacking really fast.
+And in fact, what's crazy is that we're seeing this happen with our customer base as well.
+We have seen basically the success rate has maintained, it's been fairly flat, believe it or not.
+It's gone down a little bit, but not enough to write home about.
+But the volume of failures over the past year with our customers has increased by 65%, 77%, depending on what metric that you're looking at.
+And this doesn't mean that every deployment is a failure by no stretch of the imagination.
+Over 95% of our customers are deploying successfully every single time.
+But the volume has increased quite substantially.
+And that's a big concern.
+And so back to your point, Tony, which is, has these things been around for quite some time?
+Yeah, but that doesn't mean that they're not valid.
+I think the thing is, is that most people weren't doing deployments at a rate in which they're running into these problems that they're running into now.
+And so most people weren't adopting these practices, because these are the practices that you need to adopt to get to that point where you can handle 4x, 5x the number of deployments in a successful way while reducing your deployment failure rate and reducing the outages and all the bugs and everything like that.
+We're also leaning on the fact that there were some people before AI that actually worked this out as well, right?
+So the most common improvement that you would have seen for lean or agile teams that were really investing in doing that well, it's a 240x improvement, right?
+You start off with annual deployments, and then you gradually move that to monthly, right?
+And then you gradually move that to weekly, and then you gradually move that to daily, and then you make it on demand.
+By the time you've gone from annual to kind of daily deployments, you're running at 240x your original pace.
+Those teams are the ones who discovered things like this, right?
+So they're the ones who realized feature flags were needed, and they realized that ephemeral environments are needed and progressive delivery, right?
+It's like they discovered this when they were doing that 240x increase.
+People that didn't join that movement, who maybe are now experiencing the speed for the first time, there's a lot to learn from the people that pioneered this during that lean and agile huge acceleration.
+Well, and we saw this happen internally.
+We've been deploying Octopus Deploy as a product for quite some time.
+We've been deploying it since 2012, and when we released our cloud offering back in 2018, we introduced a whole set of new problems that we weren't expecting, because up until that point, we were deploying every day, or sometimes multiple times a day, or sometimes every other day.
+But it was very, very fast.
+I was quite impressed with how fast we were able to get bug fixes out there.
+But our customer base still had to download it and install it at their own rate.
+So they weren't upgrading every single day.
+So they weren't running into these problems.
+With cloud, with SaaS, now this is a problem because now every customer is on the latest version all the time.
+So if you're deploying every single day, we sort of run into all kinds of problems, especially at the very beginning of our Octopus cloud journey, where we would push out a new feature, thinking that it's quote unquote done.
+And then customers would start using it, they start seeing all of the different edge cases, we start having these outages, not really outages, but critical bugs, causing problems, memory leaks, all these other things.
+And so with us seeing all of this, this forced us to start doing adoption, such as, well, we have ephemeral environments, we don't really have in the traditional sense, what we do is we create temporary branch instances of the particular version of Octopus, but that is an ephemeral environment.
+We use feature flags, in fact, the feature flag feature we just released was based, was something that we have been running internally for years.
+It's how we actually release functionality to our users.
+We do trunk-based development.
+We adopted that a long time ago.
+And we do progressive delivery.
+We release to a subset of our customers, and then we slowly expand it out.
+And this allows us to maintain that rate.
+In fact, it will even faster.
+We're talking about, hey, how can we push it out even quicker to our customer base instead of doing it like maybe once every other day?
+Hey, can we do it every day?
+How can we push this out faster and in a safer way?
+Doing one of these things is good, but really to get the benefit, all four of these working together sort of maximizes that benefit.
+But as we know, change can be tough.
+How do we convince people, or is there a path that we can say, hey, like, go do it in this order, loosely speaking?
+What does that look like?
+Is that a thing, Bob?
+Yeah, I mean, honestly, the easiest to get started with is feature flags.
+Adopt them first.
+I think that's definitely going to be the easiest.
+You can start using the feature right now.
+Either use Octopus or some other.
+We'd love to use Octopus, but use whatever feature flagging service that you have out there.
+If you already have something already working, start adopting that.
+Because you don't really have to change a lot in terms of how you are branching.
+You don't really have to change a lot in terms of how you are deploying.
+Instead, what you're doing is you're changing how you're releasing the functionality to your user base.
+And that's going to open up a whole bunch of different options and a whole bunch of different ideas.
+And then from there, you're going to start saying, well, wow, we can actually push a lot faster.
+I can start incrementally building my feature instead of pushing it all at once.
+And so that really is what opens up trunk-based development in my mind.
+And then from there, now we're deploying, we're committing much faster.
+We're doing a lot more pull requests.
+Well, we need to have a place where we can safely test this.
+Okay.
+Well, now this is when you start wanting to look at ephemeral environments.
+And then after that, then it comes to, okay, well, now we want to deploy, we've pushed a lot of these changes and we're merging a lot.
+Now we want to deploy every day, ideally, maybe even the middle of the day.
+That's a bit much for some folks.
+But then you can start looking at, okay, how can we start doing progressive delivery strategies, such as blue-green deployments or canary deployments or red-black deployments or the staging slots or whatever you want to do, whatever is offered by your particular tool or your platform that you have.
+So it's kind of a, it is kind of almost like a pyramid where you kind of start with a foundation, which is feature flags.
+And then from there, it kind of builds on top of one another.
+Yeah, exactly.
+I think feature flags unlock your ability to do all of the other things.
+When you think about risk in software delivery, there's the chance of something happening.
+And then there's the damage it causes.
+And this set of practices operates against both of those.
+So trunk-based development is reducing the probability that there will be a problem.
+Feature flags can limit the blast radius of that because if you switch a feature flag on and it's not good, switch it back off again.
+And ephemeral environments are helping you to reduce the probability because you can test it faster.
+You don't have to wait and queue up for a shared environment.
+Rolling deployments are a great way of finding out if there's a problem without it impacting every customer.
+So it's reducing the blast radius.
+So you're operating against the two sliders that are involved in risk, the probability and the blast radius of that change.
+The worst thing you can do, which is what we see all the time, is you have a deployment that does go wrong.
+And then people start slowing it down, thinking that that's going to help.
+But that actually increases the probability of there being a problem because you're building up more and more change before you deploy it.
+And it's making the blast radius bigger, right?
+You're going to have a bigger impact to it.
+So all of the practices of the past that try to manage risk by slowing things down actually do completely the opposite.
+And that's why we're so strong in challenging that view.
+Like the idea of a monthly change approval board setting the pace of your software delivery is such a bad idea.
+And there's tons of research as well that also says this will actually make you less stable, less reliable.
+You know, it's bad news.
+That's why we want to kind of come all the way away from that.
+You know, I couldn't help but think of an analogy, and it's a pretty morbid analogy.
+But it's something that they teach in the military, which is when you're ambushed, the natural tendency of when you're ambushed is to turtle up, is to get into protective cover, and to fight back on the ambush.
+But that is the thing that's actually going to kill you.
+That's the thing that's the worst option.
+The best way to get out of an ambush is what they call get off the X.
+The best way out is through, is to go through as fast.
+Basically, we've got to get out of this.
+So, to your point of, well, we want to slow down, we want to, quote unquote, turtle up, because it's a natural reactive, like you want to protect yourself.
+That's just not going to work, honestly.
+And the other advantage of feature flags, and this is something that I thought was really interesting that I didn't think of until I saw an action, especially once you started combining it with trunk-based development, which is how you can incrementally build the feature and get to a point where you can then start releasing it to, say, your internal people first.
+And then your alpha customers, and then you can start doing it to your beta customers.
+And you can even have alpha and beta customers who can offer you this feedback.
+So, for example, we released Platform Hub.
+I think it was back in late or mid-2025.
+I can't remember.
+The reason why I can't remember all that well is because I had access to it for so long.
+I had access to it in February, and I think we released it in September of 2025.
+And so, because we turned on the feature flag just for me and my instance, and then we started doing it for other people as well, and I could start offering feedback, meaningful feedback right away.
+This isn't working because of this.
+This isn't working because of this.
+And I could see the feature getting built over time where they fixed bugs, they added functionality.
+And then it got to a point of, okay, specifically with process templates, this looks good.
+Let's give this out to our user base now.
+And when we turned on the flag, it was such an almost non-event.
+And that's actually the ideal scenario for deployment is it's not a big production.
+It's not a we're going to bring a bunch of people in and order a whole bunch of pizza and hope for the best.
+It's a I pushed a button.
+Okay.
+Well, that was neat.
+I guess that's the end.
+And so, yeah, that to me is really kind of a very telling experience in terms of what we really want all of our customers to get to, not just our customers, but everyone to get to in delivering software.
+I'm sure this will be a running theme in weeks ahead, but I think we've reached that point, Steve.
+Can you enlighten us with what is the question of the week?
+I don't know if it'll be enlightening.
+I hope you'll enlighten me by answering the question of the week.
+Like when we need to get changes from our developing machines into production, we want to do that more often.
+And we're going to come across loads of objections to that, mostly from outside of the team, whether that's compliance or security or business people that are just scared of what happens when we deploy.
+How do we overcome those objections?
+You know, that's that's always been a interesting thing because I remember I was telling my business owner, this is back when I was a developer for a loan origination system.
+I told my business owner, my dream is to be able to deploy multiple times a week to production.
+And the look on her face was sheer abject terror because she's thinking about the past.
+And I can't help it because, yes, it was at that point is a total disaster.
+It was multiple, multiple hour deployments.
+It took us every single time we did a deployment as an emergency fix after that.
+And so honestly, it's in my mind, it's a couple of things.
+It's the first thing is do it incrementally.
+Don't try to, quote unquote, eat the elephant in one bite.
+You know, you have to eat the elephant, you know, one small bite at a time.
+The second thing is track your stats, record everything and be able to show the receipts.
+They go, OK, since we've increased our since we've automated, we solve these problems and we've increased our deployment frequency from once a quarter to now once a month.
+Here is how often we have an emergency fix now.
+And when you show them, it's like, well, before we had an emergency fix is like 90, 95% of the time.
+Now it's less than 1% of the time.
+That's a pretty big change.
+I mean, that's a noticeable change.
+Then people start starting to, they start to trust.
+They go, OK, they have an idea.
+They have a handle on all the problems.
+Yeah, like I'm going to double down.
+I would probably say me and my friend Bob about 15 minutes ago in this episode where we looked at the data.
+This isn't a you problem.
+This is a math problem where you start to ramp up that volume of change.
+We know what's going to happen if you keep doing what you've been doing and delivering software the way you've been delivering software.
+If you have five incidents per month and you 4X your volume of change, hey, now you've got 20.
+Good luck.
+So that's really just the reality of what the data we can see is showing.
+But to Bob, it'll probably be more powerful if they see that in their own data.
+They'll take action then.
+But you would hope most people wouldn't wait to see that and kind of can work the math themselves out that that's where it's going.
+But opinions, objections, call them whatever you want.
+They probably weren't going to stack up too long against data.
+It's recency bias.
+I mean, people, when you have a lot of failures all at once, you just can't help yourself.
+Yeah, there's a real strong influence of past trauma on how an organization responds to this idea.
+The data definitely helps.
+It also helps sometimes as developers.
+We can be a bit too factual with data and it doesn't work.
+We have to bear in mind there's a lot of emotion involved in this as well.
+I like to identify the person who's getting the phone calls.
+If they're phoning up your CTO and complaining, if customers are phoning them, making their life difficult, if you can stop that from happening, that's going to be a huge improvement.
+Right.
+They're going to notice that.
+So add the emotional part to that as well.
+Make it so that when you deploy, it's like a non-event, right?
+No phones ringing, no one panicking.
+If something does go wrong, practice handling that in a way that's super calm so that that fault doesn't seem as traumatic.
+And just make sure that you have a really good view on how you can easily deploy the software, whether that's the version being deployed accurately the first time, or if it's you redeploying a previous version to kind of back away from the new version.
+And make sure you've got some good monitoring there so you know it's broken before anyone else does.
+And once you do that, deployments to people outside of the development team do become super boring, and that's when they are more willing to press the button more often.
+Because they're like, yeah, it's fine.
+Deployments are not a problem.
+Do it more.
+I don't care.
+That's the dream.
+Okay.
+Super.
+Thank you.
+We will leave it there.
+Thank you, everybody, for joining us today.
+Let us know.
+Are you starting to experiment or go down this path?
+We will, as I say, start exploring the other 19 things over the next few weeks, and I'm sure we'll revisit the four that we touched on today.
+If you enjoyed this episode, please subscribe on YouTube or find us on your audio podcast of choice.
+Search for Software Delivered.
+We are no longer continuously delivered.
+Yeah.
+Happy deployments, and we will see you in the next one.
+See you later, everyone.
+Bye-bye.
+Bye-bye.
+Bye-bye.
+Bye-bye.

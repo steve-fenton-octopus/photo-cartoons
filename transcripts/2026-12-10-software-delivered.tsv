@@ -1,0 +1,327 @@
+start	end	text
+0	2740	You know, I hope we're not getting down into the quark level.
+2940	4640	I mean, you talked about going all the way down.
+4760	5600	I mean, that's a bit much, man.
+15280	15980	Hello, everyone.
+16220	20520	Welcome to Software Delivered, where we delve into the topic of modern software delivery.
+20800	26080	I am your host, Tony Kelly, and I'm joined by our regulars, Mr. Bob Walker and Steve Fenton.
+27100	34300	This week, we are going to talk about four practices that we believe are now required for modern software delivery.
+34680	43360	And like most software teams on the planet, if you're increasing throughput right now, these are the things that we think you need to do it safely.
+44040	55400	And the analogy that I've heard, Steve, you've talked about in the past is a bit like, hey, when cars got faster, we added these things to them like seatbelts and airbags to make them safer as we went faster.
+55400	63720	Sure. So I think if anyone's been on the last few episodes, we've talked quite a bit about the 23 things.
+64080	65740	And now we're going to look at four.
+66440	67500	Steve, I'll start with you.
+67660	69420	What's happened to those other 19 things?
+70500	72140	So they're all still there.
+72260	74640	But what we're doing is we're looking at different zoom levels.
+74640	86740	I think when we introduced the 23 things, we kind of agreed that there was one thing overarching at all, which is like this high quality, timely feedback, which is what kind of powers the whole thing.
+86860	89980	So that's that's the real kind of top level view.
+90160	98020	There's one thing we're kind of like zooming in just a little bit now to look at four things that sit beneath that and that support that.
+98020	100300	And then you can keep zooming in, right?
+100420	106260	You can keep going down to more and more levels and you get to lower level capabilities.
+106380	108520	You can break those down even further.
+108780	112720	It's almost like you keep splitting things and you're like getting down to smaller and smaller pieces.
+112720	116580	It's like the atom is not the smallest thing because inside of it, there's these other things.
+117040	119820	So we're just zooming in a little bit further to four.
+120020	128440	This also is helpful because we were really trying to think hard about how you introduce 23 things to people and go, here you go.
+128500	129300	Here's 23 things.
+129460	129980	Good luck.
+130100	131700	And this is better, right?
+131800	134980	We can we've done the high quality, timely feedback.
+135460	137740	Now we go down one level, four more things.
+138060	140620	You know, I hope we're not getting down into the quark level.
+140720	142520	I mean, you talked about going all the way down.
+142520	143500	I mean, that's a bit much, man.
+143720	147940	It's good that we're starting with four as opposed to trying to introduce all 23 things.
+148120	154260	This feels like an appropriate zoom level, especially once we start getting into the actual thing, the four things we're going to be talking about.
+154440	156760	Because they all, honestly, they all intertwine with one another.
+156900	158740	And that's, that's the absolute key thing.
+158860	162040	It's not just, we're going to throw a whole bunch of crap at you and hope for the best.
+162260	168000	It's going to be very much of, hey, how can we present this to you in a very meaningful way?
+168000	174400	If I try to process that, my second terrible analogy of the episode is we have a map and we're zooming in and out.
+174600	177860	This high quality, frequent feedback is kind of country level.
+178680	181120	Today, we're kind of going down to state level.
+181640	185220	And then some point after this, we'll kind of go to cities and towns.
+185600	185940	We'll zoom in.
+186060	186700	Is that fair?
+187300	187580	Yeah.
+187960	188160	Okay.
+188560	189800	Let's start at state level.
+189980	190900	What are the four things?
+191500	191680	Yeah.
+192020	192100	Yeah.
+192340	193120	So we've teased you enough.
+193320	197660	So the four things are, it's like, this is an ongoing, just big tease to get to this point.
+197880	204620	No, the four things are trunk-based development, feature flags, ephemeral environments, and progressive delivery.
+205160	212820	Those are the kind of the four things that we think are the most important things that we need to be focused in on, especially when it comes to software delivery.
+212820	216760	Because when it's all said and done, a lot of the other concepts are pretty well known.
+216940	217100	Okay.
+217140	218520	I need to automate my deployments.
+218640	219800	I want to automate my tests.
+219940	225640	But these are the four things that, honestly, these are the things that we see when companies are adopting these practices.
+225900	228160	This is what truly takes them up to the next level.
+228720	228820	Yeah.
+228880	232120	And crucially, they kind of remove the objections to each other.
+232560	237260	So trunk-based development, lots of people object to that when you try and talk about it.
+237340	238900	They've got loads of reasons not to do it.
+239100	241060	You know, we don't want people to see our unfinished work.
+241060	243660	And so, bam, feature flags, right?
+243760	246720	You can now hide that work so that it's no longer an objection.
+246720	254500	It's no longer a reason to hold onto a branch for weeks or months, you know, and to accumulate all of that risk.
+254900	264380	So the idea behind these four is that they all support this idea of integrating frequently when it's super easy to do.
+264620	266920	We can still decide when users see stuff.
+267040	269760	They don't have to get it when we integrate and deploy that code.
+269760	273380	And also the feature flags give us loads of other benefits as well.
+273600	288520	And I think the most important thing also to remember is the reason why we're kind of really starting off with these four things is because all too often what we see with our customer base is that they will automate their deployments and get to the point of, hey, we're going from quarterly or monthly releases.
+288520	294060	Now we're getting down to weekly releases, maybe even get to the point where you're doing multiple releases to production a week.
+295100	297740	And honestly, at that point, most people, they kind of stop.
+297900	298940	They go, yep, we've hit a good point.
+299460	300040	We're done.
+300180	301800	We don't really need to worry about this problem.
+301960	303200	We quote unquote solve deployments.
+304680	313020	But with the rise of AI-assisted coding tools, it's a bit of a problem now because the frequency of deployments has substantially increased.
+313020	318040	So one of the most interesting things that I've read a long time ago is called the Idea Factory.
+318300	321040	It was all about the history of Bell Labs.
+321280	326400	And what Bell Labs really famously did is they invented the transistor amongst other things.
+326500	329120	And the reason why they did that is because of one reason.
+329680	332320	The volume of calls is always increasing.
+332640	334360	And we see this with our customer base.
+334360	340340	So I've been looking through all of our growing customers and seeing, hey, what are their deployments looking like?
+340460	349920	And for a long period of time, deployments were increasing by 1.15x to about 2.5x year over year.
+349960	350880	You look at the Bell curve.
+351700	358160	And recently, we've seen this increase quite substantially where now it's 1.2x, which doesn't sound like a lot.
+358320	364200	But now the upper end has shifted up to 3.5x and is getting closer and closer to 4x.
+364200	369980	And so that means the number of deployments that you're doing per day is increasing by 4x.
+370280	374780	And that's a huge problem because now you're talking about more deployments going through.
+375180	378560	And we need to be able to do this in a faster and a safer way.
+378760	382940	There's also an interesting angle to this where like trunk-based development, feature flags,
+383080	385000	ephemeral environments, progressive delivery, they're not new.
+385280	386440	They've kind of been there.
+386740	388900	People have been talking about them for quite some time.
+388900	394920	But there's such a craze at the moment with like AI creating all of this new stuff.
+395160	399160	And we're talking around the sort of how that's actually pushing change volume.
+399360	402120	Whereas these things have kind of maybe always been the answer,
+402300	406400	but people have looked at them as optional or things they didn't need a reach for.
+406400	410340	But the environment change is starting to push people towards like,
+410460	417700	you kind of need this now to do that volume of change sort of in a safer, less risky way.
+417880	421440	I think that's the interesting bit from my perspective at least.
+421560	426460	You're not wrong at all there because the volume of changes has increased quite substantially.
+426600	431400	Like I said, we're seeing kind of a hockey stick at the moment in terms of the number of deployments
+431400	437320	per day, but here's a crazy thing to kind of think about is that the deployment success rate,
+437460	441040	that's a fairly common metric, how successful are my deployments?
+441160	441840	You know, what's the percentage?
+442360	449160	If you're just maintaining that success rate, you are actually increasing your deployment failure rate.
+449300	453660	And what I mean by that, so imagine for a second that you had a success rate of 99%.
+454420	456680	And that means one failure out of every hundred.
+456680	464100	If you increase the number of deployments per day by 4x, this means now you have four failures per day
+464100	466120	instead of one failure a day.
+466400	468240	And that starts stacking really fast.
+468400	471600	And in fact, what's crazy is that we're seeing this happen with our customer base as well.
+472220	477400	We have seen basically the success rate has maintained, it's been fairly flat, believe it or not.
+477520	479460	It's gone down a little bit, but not enough to write home about.
+479460	490060	But the volume of failures over the past year with our customers has increased by 65%, 77%, depending on what metric that you're looking at.
+490280	494160	And this doesn't mean that every deployment is a failure by no stretch of the imagination.
+494300	499120	Over 95% of our customers are deploying successfully every single time.
+499280	502560	But the volume has increased quite substantially.
+502560	503920	And that's a big concern.
+503920	508660	And so back to your point, Tony, which is, has these things been around for quite some time?
+509120	512640	Yeah, but that doesn't mean that they're not valid.
+512940	520580	I think the thing is, is that most people weren't doing deployments at a rate in which they're running into these problems that they're running into now.
+521200	538360	And so most people weren't adopting these practices, because these are the practices that you need to adopt to get to that point where you can handle 4x, 5x the number of deployments in a successful way while reducing your deployment failure rate and reducing the outages and all the bugs and everything like that.
+538360	545680	We're also leaning on the fact that there were some people before AI that actually worked this out as well, right?
+545840	557860	So the most common improvement that you would have seen for lean or agile teams that were really investing in doing that well, it's a 240x improvement, right?
+557860	563440	You start off with annual deployments, and then you gradually move that to monthly, right?
+563660	568940	And then you gradually move that to weekly, and then you gradually move that to daily, and then you make it on demand.
+569260	577400	By the time you've gone from annual to kind of daily deployments, you're running at 240x your original pace.
+578680	581620	Those teams are the ones who discovered things like this, right?
+581620	590000	So they're the ones who realized feature flags were needed, and they realized that ephemeral environments are needed and progressive delivery, right?
+590100	594800	It's like they discovered this when they were doing that 240x increase.
+595760	608860	People that didn't join that movement, who maybe are now experiencing the speed for the first time, there's a lot to learn from the people that pioneered this during that lean and agile huge acceleration.
+608860	611180	Well, and we saw this happen internally.
+612200	617100	We've been deploying Octopus Deploy as a product for quite some time.
+617400	633520	We've been deploying it since 2012, and when we released our cloud offering back in 2018, we introduced a whole set of new problems that we weren't expecting, because up until that point, we were deploying every day, or sometimes multiple times a day, or sometimes every other day.
+633660	634980	But it was very, very fast.
+635120	638360	I was quite impressed with how fast we were able to get bug fixes out there.
+639060	643620	But our customer base still had to download it and install it at their own rate.
+643760	646740	So they weren't upgrading every single day.
+646880	648200	So they weren't running into these problems.
+648640	654940	With cloud, with SaaS, now this is a problem because now every customer is on the latest version all the time.
+654940	664340	So if you're deploying every single day, we sort of run into all kinds of problems, especially at the very beginning of our Octopus cloud journey, where we would push out a new feature, thinking that it's quote unquote done.
+664340	675880	And then customers would start using it, they start seeing all of the different edge cases, we start having these outages, not really outages, but critical bugs, causing problems, memory leaks, all these other things.
+675880	690200	And so with us seeing all of this, this forced us to start doing adoption, such as, well, we have ephemeral environments, we don't really have in the traditional sense, what we do is we create temporary branch instances of the particular version of Octopus, but that is an ephemeral environment.
+690200	698360	We use feature flags, in fact, the feature flag feature we just released was based, was something that we have been running internally for years.
+698520	700340	It's how we actually release functionality to our users.
+700740	701960	We do trunk-based development.
+702080	703680	We adopted that a long time ago.
+704080	705380	And we do progressive delivery.
+705520	709120	We release to a subset of our customers, and then we slowly expand it out.
+709240	710980	And this allows us to maintain that rate.
+711060	712120	In fact, it will even faster.
+712680	719000	We're talking about, hey, how can we push it out even quicker to our customer base instead of doing it like maybe once every other day?
+719000	720460	Hey, can we do it every day?
+720580	722960	How can we push this out faster and in a safer way?
+723600	730480	Doing one of these things is good, but really to get the benefit, all four of these working together sort of maximizes that benefit.
+730700	733400	But as we know, change can be tough.
+733940	741640	How do we convince people, or is there a path that we can say, hey, like, go do it in this order, loosely speaking?
+741840	742840	What does that look like?
+742900	744260	Is that a thing, Bob?
+744460	748480	Yeah, I mean, honestly, the easiest to get started with is feature flags.
+749200	750080	Adopt them first.
+750380	752480	I think that's definitely going to be the easiest.
+752660	755640	You can start using the feature right now.
+755820	757200	Either use Octopus or some other.
+757320	761200	We'd love to use Octopus, but use whatever feature flagging service that you have out there.
+761320	763620	If you already have something already working, start adopting that.
+763760	769240	Because you don't really have to change a lot in terms of how you are branching.
+769440	772240	You don't really have to change a lot in terms of how you are deploying.
+772840	776840	Instead, what you're doing is you're changing how you're releasing the functionality to your user base.
+777000	781740	And that's going to open up a whole bunch of different options and a whole bunch of different ideas.
+782220	786220	And then from there, you're going to start saying, well, wow, we can actually push a lot faster.
+786340	791360	I can start incrementally building my feature instead of pushing it all at once.
+791360	794920	And so that really is what opens up trunk-based development in my mind.
+795600	799440	And then from there, now we're deploying, we're committing much faster.
+799580	800620	We're doing a lot more pull requests.
+800740	803300	Well, we need to have a place where we can safely test this.
+803900	804300	Okay.
+804440	808220	Well, now this is when you start wanting to look at ephemeral environments.
+809000	815120	And then after that, then it comes to, okay, well, now we want to deploy, we've pushed a lot of these changes and we're merging a lot.
+815420	819460	Now we want to deploy every day, ideally, maybe even the middle of the day.
+819560	821640	That's a bit much for some folks.
+821760	836900	But then you can start looking at, okay, how can we start doing progressive delivery strategies, such as blue-green deployments or canary deployments or red-black deployments or the staging slots or whatever you want to do, whatever is offered by your particular tool or your platform that you have.
+836900	842960	So it's kind of a, it is kind of almost like a pyramid where you kind of start with a foundation, which is feature flags.
+843100	845080	And then from there, it kind of builds on top of one another.
+845500	846160	Yeah, exactly.
+846320	850520	I think feature flags unlock your ability to do all of the other things.
+850740	855320	When you think about risk in software delivery, there's the chance of something happening.
+855940	857880	And then there's the damage it causes.
+858660	861640	And this set of practices operates against both of those.
+862000	866320	So trunk-based development is reducing the probability that there will be a problem.
+866840	875180	Feature flags can limit the blast radius of that because if you switch a feature flag on and it's not good, switch it back off again.
+875540	880800	And ephemeral environments are helping you to reduce the probability because you can test it faster.
+880820	883200	You don't have to wait and queue up for a shared environment.
+883700	888680	Rolling deployments are a great way of finding out if there's a problem without it impacting every customer.
+888680	890000	So it's reducing the blast radius.
+890000	898420	So you're operating against the two sliders that are involved in risk, the probability and the blast radius of that change.
+898420	905060	The worst thing you can do, which is what we see all the time, is you have a deployment that does go wrong.
+905360	910540	And then people start slowing it down, thinking that that's going to help.
+910820	917760	But that actually increases the probability of there being a problem because you're building up more and more change before you deploy it.
+917760	920840	And it's making the blast radius bigger, right?
+920920	922360	You're going to have a bigger impact to it.
+922360	930940	So all of the practices of the past that try to manage risk by slowing things down actually do completely the opposite.
+931180	934460	And that's why we're so strong in challenging that view.
+934800	940940	Like the idea of a monthly change approval board setting the pace of your software delivery is such a bad idea.
+940940	948140	And there's tons of research as well that also says this will actually make you less stable, less reliable.
+948880	950540	You know, it's bad news.
+950760	953440	That's why we want to kind of come all the way away from that.
+953680	957420	You know, I couldn't help but think of an analogy, and it's a pretty morbid analogy.
+957420	969780	But it's something that they teach in the military, which is when you're ambushed, the natural tendency of when you're ambushed is to turtle up, is to get into protective cover, and to fight back on the ambush.
+970080	972520	But that is the thing that's actually going to kill you.
+972680	974760	That's the thing that's the worst option.
+975000	978700	The best way to get out of an ambush is what they call get off the X.
+978900	981500	The best way out is through, is to go through as fast.
+981620	983200	Basically, we've got to get out of this.
+983720	991180	So, to your point of, well, we want to slow down, we want to, quote unquote, turtle up, because it's a natural reactive, like you want to protect yourself.
+992200	994060	That's just not going to work, honestly.
+994600	1013100	And the other advantage of feature flags, and this is something that I thought was really interesting that I didn't think of until I saw an action, especially once you started combining it with trunk-based development, which is how you can incrementally build the feature and get to a point where you can then start releasing it to, say, your internal people first.
+1013520	1017600	And then your alpha customers, and then you can start doing it to your beta customers.
+1018120	1022220	And you can even have alpha and beta customers who can offer you this feedback.
+1022560	1025220	So, for example, we released Platform Hub.
+1026200	1029020	I think it was back in late or mid-2025.
+1029280	1030000	I can't remember.
+1030080	1033880	The reason why I can't remember all that well is because I had access to it for so long.
+1034000	1037940	I had access to it in February, and I think we released it in September of 2025.
+1038620	1048600	And so, because we turned on the feature flag just for me and my instance, and then we started doing it for other people as well, and I could start offering feedback, meaningful feedback right away.
+1048860	1050320	This isn't working because of this.
+1050420	1051580	This isn't working because of this.
+1051880	1056400	And I could see the feature getting built over time where they fixed bugs, they added functionality.
+1056400	1062060	And then it got to a point of, okay, specifically with process templates, this looks good.
+1062200	1064680	Let's give this out to our user base now.
+1065520	1069800	And when we turned on the flag, it was such an almost non-event.
+1069980	1074120	And that's actually the ideal scenario for deployment is it's not a big production.
+1074400	1080020	It's not a we're going to bring a bunch of people in and order a whole bunch of pizza and hope for the best.
+1080360	1081620	It's a I pushed a button.
+1081960	1082400	Okay.
+1082580	1083420	Well, that was neat.
+1085680	1086840	I guess that's the end.
+1086840	1098160	And so, yeah, that to me is really kind of a very telling experience in terms of what we really want all of our customers to get to, not just our customers, but everyone to get to in delivering software.
+1098360	1104720	I'm sure this will be a running theme in weeks ahead, but I think we've reached that point, Steve.
+1105440	1108580	Can you enlighten us with what is the question of the week?
+1108820	1109940	I don't know if it'll be enlightening.
+1110020	1112940	I hope you'll enlighten me by answering the question of the week.
+1112940	1119480	Like when we need to get changes from our developing machines into production, we want to do that more often.
+1119540	1128940	And we're going to come across loads of objections to that, mostly from outside of the team, whether that's compliance or security or business people that are just scared of what happens when we deploy.
+1129520	1131220	How do we overcome those objections?
+1131720	1142020	You know, that's that's always been a interesting thing because I remember I was telling my business owner, this is back when I was a developer for a loan origination system.
+1142020	1148260	I told my business owner, my dream is to be able to deploy multiple times a week to production.
+1148760	1156960	And the look on her face was sheer abject terror because she's thinking about the past.
+1157580	1164920	And I can't help it because, yes, it was at that point is a total disaster.
+1164920	1168160	It was multiple, multiple hour deployments.
+1168460	1173960	It took us every single time we did a deployment as an emergency fix after that.
+1174140	1177820	And so honestly, it's in my mind, it's a couple of things.
+1178000	1180060	It's the first thing is do it incrementally.
+1180300	1183020	Don't try to, quote unquote, eat the elephant in one bite.
+1183220	1185800	You know, you have to eat the elephant, you know, one small bite at a time.
+1186380	1193400	The second thing is track your stats, record everything and be able to show the receipts.
+1193540	1203440	They go, OK, since we've increased our since we've automated, we solve these problems and we've increased our deployment frequency from once a quarter to now once a month.
+1203980	1206900	Here is how often we have an emergency fix now.
+1206900	1213040	And when you show them, it's like, well, before we had an emergency fix is like 90, 95% of the time.
+1214340	1217460	Now it's less than 1% of the time.
+1218300	1219540	That's a pretty big change.
+1219720	1220780	I mean, that's a noticeable change.
+1220880	1223160	Then people start starting to, they start to trust.
+1223280	1225280	They go, OK, they have an idea.
+1225400	1226860	They have a handle on all the problems.
+1227260	1229320	Yeah, like I'm going to double down.
+1229500	1235640	I would probably say me and my friend Bob about 15 minutes ago in this episode where we looked at the data.
+1235640	1236720	This isn't a you problem.
+1236880	1241240	This is a math problem where you start to ramp up that volume of change.
+1241760	1246980	We know what's going to happen if you keep doing what you've been doing and delivering software the way you've been delivering software.
+1247120	1252500	If you have five incidents per month and you 4X your volume of change, hey, now you've got 20.
+1252860	1253600	Good luck.
+1253920	1259040	So that's really just the reality of what the data we can see is showing.
+1259420	1262460	But to Bob, it'll probably be more powerful if they see that in their own data.
+1262460	1263640	They'll take action then.
+1263800	1270440	But you would hope most people wouldn't wait to see that and kind of can work the math themselves out that that's where it's going.
+1270640	1273300	But opinions, objections, call them whatever you want.
+1273420	1276160	They probably weren't going to stack up too long against data.
+1276340	1277440	It's recency bias.
+1277660	1281340	I mean, people, when you have a lot of failures all at once, you just can't help yourself.
+1281640	1288260	Yeah, there's a real strong influence of past trauma on how an organization responds to this idea.
+1288260	1289720	The data definitely helps.
+1290440	1292620	It also helps sometimes as developers.
+1292820	1296080	We can be a bit too factual with data and it doesn't work.
+1296220	1299700	We have to bear in mind there's a lot of emotion involved in this as well.
+1299860	1302820	I like to identify the person who's getting the phone calls.
+1303480	1312520	If they're phoning up your CTO and complaining, if customers are phoning them, making their life difficult, if you can stop that from happening, that's going to be a huge improvement.
+1312780	1312840	Right.
+1312840	1313940	They're going to notice that.
+1314520	1316880	So add the emotional part to that as well.
+1317100	1323000	Make it so that when you deploy, it's like a non-event, right?
+1323160	1325400	No phones ringing, no one panicking.
+1325680	1333640	If something does go wrong, practice handling that in a way that's super calm so that that fault doesn't seem as traumatic.
+1333640	1349660	And just make sure that you have a really good view on how you can easily deploy the software, whether that's the version being deployed accurately the first time, or if it's you redeploying a previous version to kind of back away from the new version.
+1349860	1355120	And make sure you've got some good monitoring there so you know it's broken before anyone else does.
+1355120	1365720	And once you do that, deployments to people outside of the development team do become super boring, and that's when they are more willing to press the button more often.
+1365720	1367100	Because they're like, yeah, it's fine.
+1367160	1368140	Deployments are not a problem.
+1368400	1369020	Do it more.
+1369060	1369560	I don't care.
+1369980	1370800	That's the dream.
+1371320	1371700	Okay.
+1371880	1372160	Super.
+1372540	1373240	Thank you.
+1373360	1374580	We will leave it there.
+1374780	1376760	Thank you, everybody, for joining us today.
+1377520	1378340	Let us know.
+1378440	1381080	Are you starting to experiment or go down this path?
+1381080	1389460	We will, as I say, start exploring the other 19 things over the next few weeks, and I'm sure we'll revisit the four that we touched on today.
+1389640	1395580	If you enjoyed this episode, please subscribe on YouTube or find us on your audio podcast of choice.
+1395780	1397180	Search for Software Delivered.
+1397240	1399140	We are no longer continuously delivered.
+1400020	1400340	Yeah.
+1400520	1402960	Happy deployments, and we will see you in the next one.
+1403820	1404460	See you later, everyone.
+1404920	1405260	Bye-bye.
+1406940	1407820	Bye-bye.
+1408020	1410460	Bye-bye.
+1411080	1416880	Bye-bye.

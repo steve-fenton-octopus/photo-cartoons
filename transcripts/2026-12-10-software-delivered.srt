@@ -1,0 +1,1304 @@
+1
+00:00:00,000 --> 00:00:02,740
+You know, I hope we're not getting down into the quark level.
+
+2
+00:00:02,940 --> 00:00:04,640
+I mean, you talked about going all the way down.
+
+3
+00:00:04,760 --> 00:00:05,600
+I mean, that's a bit much, man.
+
+4
+00:00:15,280 --> 00:00:15,980
+Hello, everyone.
+
+5
+00:00:16,220 --> 00:00:20,520
+Welcome to Software Delivered, where we delve into the topic of modern software delivery.
+
+6
+00:00:20,800 --> 00:00:26,080
+I am your host, Tony Kelly, and I'm joined by our regulars, Mr. Bob Walker and Steve Fenton.
+
+7
+00:00:27,100 --> 00:00:34,300
+This week, we are going to talk about four practices that we believe are now required for modern software delivery.
+
+8
+00:00:34,680 --> 00:00:43,360
+And like most software teams on the planet, if you're increasing throughput right now, these are the things that we think you need to do it safely.
+
+9
+00:00:44,040 --> 00:00:55,400
+And the analogy that I've heard, Steve, you've talked about in the past is a bit like, hey, when cars got faster, we added these things to them like seatbelts and airbags to make them safer as we went faster.
+
+10
+00:00:55,400 --> 00:01:03,720
+Sure. So I think if anyone's been on the last few episodes, we've talked quite a bit about the 23 things.
+
+11
+00:01:04,080 --> 00:01:05,740
+And now we're going to look at four.
+
+12
+00:01:06,440 --> 00:01:07,500
+Steve, I'll start with you.
+
+13
+00:01:07,660 --> 00:01:09,420
+What's happened to those other 19 things?
+
+14
+00:01:10,500 --> 00:01:12,140
+So they're all still there.
+
+15
+00:01:12,260 --> 00:01:14,640
+But what we're doing is we're looking at different zoom levels.
+
+16
+00:01:14,640 --> 00:01:26,740
+I think when we introduced the 23 things, we kind of agreed that there was one thing overarching at all, which is like this high quality, timely feedback, which is what kind of powers the whole thing.
+
+17
+00:01:26,860 --> 00:01:29,980
+So that's that's the real kind of top level view.
+
+18
+00:01:30,160 --> 00:01:38,020
+There's one thing we're kind of like zooming in just a little bit now to look at four things that sit beneath that and that support that.
+
+19
+00:01:38,020 --> 00:01:40,300
+And then you can keep zooming in, right?
+
+20
+00:01:40,420 --> 00:01:46,260
+You can keep going down to more and more levels and you get to lower level capabilities.
+
+21
+00:01:46,380 --> 00:01:48,520
+You can break those down even further.
+
+22
+00:01:48,780 --> 00:01:52,720
+It's almost like you keep splitting things and you're like getting down to smaller and smaller pieces.
+
+23
+00:01:52,720 --> 00:01:56,580
+It's like the atom is not the smallest thing because inside of it, there's these other things.
+
+24
+00:01:57,040 --> 00:01:59,820
+So we're just zooming in a little bit further to four.
+
+25
+00:02:00,020 --> 00:02:08,440
+This also is helpful because we were really trying to think hard about how you introduce 23 things to people and go, here you go.
+
+26
+00:02:08,500 --> 00:02:09,300
+Here's 23 things.
+
+27
+00:02:09,460 --> 00:02:09,980
+Good luck.
+
+28
+00:02:10,100 --> 00:02:11,700
+And this is better, right?
+
+29
+00:02:11,800 --> 00:02:14,980
+We can we've done the high quality, timely feedback.
+
+30
+00:02:15,460 --> 00:02:17,740
+Now we go down one level, four more things.
+
+31
+00:02:18,060 --> 00:02:20,620
+You know, I hope we're not getting down into the quark level.
+
+32
+00:02:20,720 --> 00:02:22,520
+I mean, you talked about going all the way down.
+
+33
+00:02:22,520 --> 00:02:23,500
+I mean, that's a bit much, man.
+
+34
+00:02:23,720 --> 00:02:27,940
+It's good that we're starting with four as opposed to trying to introduce all 23 things.
+
+35
+00:02:28,120 --> 00:02:34,260
+This feels like an appropriate zoom level, especially once we start getting into the actual thing, the four things we're going to be talking about.
+
+36
+00:02:34,440 --> 00:02:36,760
+Because they all, honestly, they all intertwine with one another.
+
+37
+00:02:36,900 --> 00:02:38,740
+And that's, that's the absolute key thing.
+
+38
+00:02:38,860 --> 00:02:42,040
+It's not just, we're going to throw a whole bunch of crap at you and hope for the best.
+
+39
+00:02:42,260 --> 00:02:48,000
+It's going to be very much of, hey, how can we present this to you in a very meaningful way?
+
+40
+00:02:48,000 --> 00:02:54,400
+If I try to process that, my second terrible analogy of the episode is we have a map and we're zooming in and out.
+
+41
+00:02:54,600 --> 00:02:57,860
+This high quality, frequent feedback is kind of country level.
+
+42
+00:02:58,680 --> 00:03:01,120
+Today, we're kind of going down to state level.
+
+43
+00:03:01,640 --> 00:03:05,220
+And then some point after this, we'll kind of go to cities and towns.
+
+44
+00:03:05,600 --> 00:03:05,940
+We'll zoom in.
+
+45
+00:03:06,060 --> 00:03:06,700
+Is that fair?
+
+46
+00:03:07,300 --> 00:03:07,580
+Yeah.
+
+47
+00:03:07,960 --> 00:03:08,160
+Okay.
+
+48
+00:03:08,560 --> 00:03:09,800
+Let's start at state level.
+
+49
+00:03:09,980 --> 00:03:10,900
+What are the four things?
+
+50
+00:03:11,460 --> 00:03:11,680
+Yeah.
+
+51
+00:03:12,020 --> 00:03:12,100
+Yeah.
+
+52
+00:03:12,340 --> 00:03:13,120
+So we've teased you enough.
+
+53
+00:03:13,320 --> 00:03:17,660
+So the four things are, it's like, this is an ongoing, just big tease to get to this point.
+
+54
+00:03:17,880 --> 00:03:24,620
+No, the four things are trunk-based development, feature flags, ephemeral environments, and progressive delivery.
+
+55
+00:03:25,160 --> 00:03:32,820
+Those are the kind of the four things that we think are the most important things that we need to be focused in on, especially when it comes to software delivery.
+
+56
+00:03:32,820 --> 00:03:36,760
+Because when it's all said and done, a lot of the other concepts are pretty well known.
+
+57
+00:03:36,940 --> 00:03:37,100
+Okay.
+
+58
+00:03:37,140 --> 00:03:38,520
+I need to automate my deployments.
+
+59
+00:03:38,640 --> 00:03:39,800
+I want to automate my tests.
+
+60
+00:03:39,940 --> 00:03:45,640
+But these are the four things that, honestly, these are the things that we see when companies are adopting these practices.
+
+61
+00:03:45,900 --> 00:03:48,160
+This is what truly takes them up to the next level.
+
+62
+00:03:48,720 --> 00:03:48,820
+Yeah.
+
+63
+00:03:48,880 --> 00:03:52,120
+And crucially, they kind of remove the objections to each other.
+
+64
+00:03:52,560 --> 00:03:57,260
+So trunk-based development, lots of people object to that when you try and talk about it.
+
+65
+00:03:57,340 --> 00:03:58,900
+They've got loads of reasons not to do it.
+
+66
+00:03:59,100 --> 00:04:01,060
+You know, we don't want people to see our unfinished work.
+
+67
+00:04:01,060 --> 00:04:03,660
+And so, bam, feature flags, right?
+
+68
+00:04:03,760 --> 00:04:06,720
+You can now hide that work so that it's no longer an objection.
+
+69
+00:04:06,720 --> 00:04:14,500
+It's no longer a reason to hold onto a branch for weeks or months, you know, and to accumulate all of that risk.
+
+70
+00:04:14,900 --> 00:04:24,380
+So the idea behind these four is that they all support this idea of integrating frequently when it's super easy to do.
+
+71
+00:04:24,620 --> 00:04:26,920
+We can still decide when users see stuff.
+
+72
+00:04:27,040 --> 00:04:29,760
+They don't have to get it when we integrate and deploy that code.
+
+73
+00:04:29,760 --> 00:04:33,380
+And also the feature flags give us loads of other benefits as well.
+
+74
+00:04:33,600 --> 00:04:48,520
+And I think the most important thing also to remember is the reason why we're kind of really starting off with these four things is because all too often what we see with our customer base is that they will automate their deployments and get to the point of, hey, we're going from quarterly or monthly releases.
+
+75
+00:04:48,520 --> 00:04:54,060
+Now we're getting down to weekly releases, maybe even get to the point where you're doing multiple releases to production a week.
+
+76
+00:04:55,100 --> 00:04:57,740
+And honestly, at that point, most people, they kind of stop.
+
+77
+00:04:57,900 --> 00:04:58,940
+They go, yep, we've hit a good point.
+
+78
+00:04:59,460 --> 00:05:00,040
+We're done.
+
+79
+00:05:00,180 --> 00:05:01,800
+We don't really need to worry about this problem.
+
+80
+00:05:01,960 --> 00:05:03,200
+We quote unquote solve deployments.
+
+81
+00:05:04,680 --> 00:05:13,020
+But with the rise of AI-assisted coding tools, it's a bit of a problem now because the frequency of deployments has substantially increased.
+
+82
+00:05:13,020 --> 00:05:18,040
+So one of the most interesting things that I've read a long time ago is called the Idea Factory.
+
+83
+00:05:18,300 --> 00:05:21,040
+It was all about the history of Bell Labs.
+
+84
+00:05:21,280 --> 00:05:26,400
+And what Bell Labs really famously did is they invented the transistor amongst other things.
+
+85
+00:05:26,500 --> 00:05:29,120
+And the reason why they did that is because of one reason.
+
+86
+00:05:29,680 --> 00:05:32,320
+The volume of calls is always increasing.
+
+87
+00:05:32,640 --> 00:05:34,360
+And we see this with our customer base.
+
+88
+00:05:34,360 --> 00:05:40,340
+So I've been looking through all of our growing customers and seeing, hey, what are their deployments looking like?
+
+89
+00:05:40,460 --> 00:05:49,920
+And for a long period of time, deployments were increasing by 1.15x to about 2.5x year over year.
+
+90
+00:05:49,960 --> 00:05:50,880
+You look at the Bell curve.
+
+91
+00:05:51,700 --> 00:05:58,160
+And recently, we've seen this increase quite substantially where now it's 1.2x, which doesn't sound like a lot.
+
+92
+00:05:58,320 --> 00:06:04,200
+But now the upper end has shifted up to 3.5x and is getting closer and closer to 4x.
+
+93
+00:06:04,200 --> 00:06:09,980
+And so that means the number of deployments that you're doing per day is increasing by 4x.
+
+94
+00:06:10,280 --> 00:06:14,780
+And that's a huge problem because now you're talking about more deployments going through.
+
+95
+00:06:15,180 --> 00:06:18,560
+And we need to be able to do this in a faster and a safer way.
+
+96
+00:06:18,760 --> 00:06:22,940
+There's also an interesting angle to this where like trunk-based development, feature flags,
+
+97
+00:06:23,080 --> 00:06:25,000
+ephemeral environments, progressive delivery, they're not new.
+
+98
+00:06:25,280 --> 00:06:26,440
+They've kind of been there.
+
+99
+00:06:26,740 --> 00:06:28,900
+People have been talking about them for quite some time.
+
+100
+00:06:28,900 --> 00:06:34,920
+But there's such a craze at the moment with like AI creating all of this new stuff.
+
+101
+00:06:35,160 --> 00:06:39,160
+And we're talking around the sort of how that's actually pushing change volume.
+
+102
+00:06:39,360 --> 00:06:42,120
+Whereas these things have kind of maybe always been the answer,
+
+103
+00:06:42,300 --> 00:06:46,400
+but people have looked at them as optional or things they didn't need a reach for.
+
+104
+00:06:46,400 --> 00:06:50,340
+But the environment change is starting to push people towards like,
+
+105
+00:06:50,460 --> 00:06:57,700
+you kind of need this now to do that volume of change sort of in a safer, less risky way.
+
+106
+00:06:57,880 --> 00:07:01,440
+I think that's the interesting bit from my perspective at least.
+
+107
+00:07:01,560 --> 00:07:06,460
+You're not wrong at all there because the volume of changes has increased quite substantially.
+
+108
+00:07:06,600 --> 00:07:11,400
+Like I said, we're seeing kind of a hockey stick at the moment in terms of the number of deployments
+
+109
+00:07:11,400 --> 00:07:17,320
+per day, but here's a crazy thing to kind of think about is that the deployment success rate,
+
+110
+00:07:17,460 --> 00:07:21,040
+that's a fairly common metric, how successful are my deployments?
+
+111
+00:07:21,160 --> 00:07:21,840
+You know, what's the percentage?
+
+112
+00:07:22,360 --> 00:07:29,160
+If you're just maintaining that success rate, you are actually increasing your deployment failure rate.
+
+113
+00:07:29,300 --> 00:07:33,660
+And what I mean by that, so imagine for a second that you had a success rate of 99%.
+
+114
+00:07:34,420 --> 00:07:36,680
+And that means one failure out of every hundred.
+
+115
+00:07:36,680 --> 00:07:44,100
+If you increase the number of deployments per day by 4x, this means now you have four failures per day
+
+116
+00:07:44,100 --> 00:07:46,120
+instead of one failure a day.
+
+117
+00:07:46,400 --> 00:07:48,240
+And that starts stacking really fast.
+
+118
+00:07:48,400 --> 00:07:51,600
+And in fact, what's crazy is that we're seeing this happen with our customer base as well.
+
+119
+00:07:52,220 --> 00:07:57,400
+We have seen basically the success rate has maintained, it's been fairly flat, believe it or not.
+
+120
+00:07:57,520 --> 00:07:59,460
+It's gone down a little bit, but not enough to write home about.
+
+121
+00:07:59,460 --> 00:08:10,060
+But the volume of failures over the past year with our customers has increased by 65%, 77%, depending on what metric that you're looking at.
+
+122
+00:08:10,280 --> 00:08:14,160
+And this doesn't mean that every deployment is a failure by no stretch of the imagination.
+
+123
+00:08:14,300 --> 00:08:19,120
+Over 95% of our customers are deploying successfully every single time.
+
+124
+00:08:19,280 --> 00:08:22,560
+But the volume has increased quite substantially.
+
+125
+00:08:22,560 --> 00:08:23,920
+And that's a big concern.
+
+126
+00:08:23,920 --> 00:08:28,660
+And so back to your point, Tony, which is, has these things been around for quite some time?
+
+127
+00:08:29,120 --> 00:08:32,640
+Yeah, but that doesn't mean that they're not valid.
+
+128
+00:08:32,940 --> 00:08:40,580
+I think the thing is, is that most people weren't doing deployments at a rate in which they're running into these problems that they're running into now.
+
+129
+00:08:41,200 --> 00:08:58,360
+And so most people weren't adopting these practices, because these are the practices that you need to adopt to get to that point where you can handle 4x, 5x the number of deployments in a successful way while reducing your deployment failure rate and reducing the outages and all the bugs and everything like that.
+
+130
+00:08:58,360 --> 00:09:05,680
+We're also leaning on the fact that there were some people before AI that actually worked this out as well, right?
+
+131
+00:09:05,840 --> 00:09:17,860
+So the most common improvement that you would have seen for lean or agile teams that were really investing in doing that well, it's a 240x improvement, right?
+
+132
+00:09:17,860 --> 00:09:23,440
+You start off with annual deployments, and then you gradually move that to monthly, right?
+
+133
+00:09:23,660 --> 00:09:28,940
+And then you gradually move that to weekly, and then you gradually move that to daily, and then you make it on demand.
+
+134
+00:09:29,260 --> 00:09:37,400
+By the time you've gone from annual to kind of daily deployments, you're running at 240x your original pace.
+
+135
+00:09:38,680 --> 00:09:41,620
+Those teams are the ones who discovered things like this, right?
+
+136
+00:09:41,620 --> 00:09:50,000
+So they're the ones who realized feature flags were needed, and they realized that ephemeral environments are needed and progressive delivery, right?
+
+137
+00:09:50,100 --> 00:09:54,800
+It's like they discovered this when they were doing that 240x increase.
+
+138
+00:09:55,760 --> 00:10:08,860
+People that didn't join that movement, who maybe are now experiencing the speed for the first time, there's a lot to learn from the people that pioneered this during that lean and agile huge acceleration.
+
+139
+00:10:08,860 --> 00:10:11,180
+Well, and we saw this happen internally.
+
+140
+00:10:12,200 --> 00:10:17,100
+We've been deploying Octopus Deploy as a product for quite some time.
+
+141
+00:10:17,400 --> 00:10:33,520
+We've been deploying it since 2012, and when we released our cloud offering back in 2018, we introduced a whole set of new problems that we weren't expecting, because up until that point, we were deploying every day, or sometimes multiple times a day, or sometimes every other day.
+
+142
+00:10:33,660 --> 00:10:34,980
+But it was very, very fast.
+
+143
+00:10:35,120 --> 00:10:38,360
+I was quite impressed with how fast we were able to get bug fixes out there.
+
+144
+00:10:39,060 --> 00:10:43,620
+But our customer base still had to download it and install it at their own rate.
+
+145
+00:10:43,760 --> 00:10:46,740
+So they weren't upgrading every single day.
+
+146
+00:10:46,880 --> 00:10:48,200
+So they weren't running into these problems.
+
+147
+00:10:48,640 --> 00:10:54,940
+With cloud, with SaaS, now this is a problem because now every customer is on the latest version all the time.
+
+148
+00:10:54,940 --> 00:11:04,340
+So if you're deploying every single day, we sort of run into all kinds of problems, especially at the very beginning of our Octopus cloud journey, where we would push out a new feature, thinking that it's quote unquote done.
+
+149
+00:11:04,340 --> 00:11:15,880
+And then customers would start using it, they start seeing all of the different edge cases, we start having these outages, not really outages, but critical bugs, causing problems, memory leaks, all these other things.
+
+150
+00:11:15,880 --> 00:11:30,200
+And so with us seeing all of this, this forced us to start doing adoption, such as, well, we have ephemeral environments, we don't really have in the traditional sense, what we do is we create temporary branch instances of the particular version of Octopus, but that is an ephemeral environment.
+
+151
+00:11:30,200 --> 00:11:38,360
+We use feature flags, in fact, the feature flag feature we just released was based, was something that we have been running internally for years.
+
+152
+00:11:38,520 --> 00:11:40,340
+It's how we actually release functionality to our users.
+
+153
+00:11:40,740 --> 00:11:41,960
+We do trunk-based development.
+
+154
+00:11:42,080 --> 00:11:43,680
+We adopted that a long time ago.
+
+155
+00:11:44,080 --> 00:11:45,380
+And we do progressive delivery.
+
+156
+00:11:45,520 --> 00:11:49,120
+We release to a subset of our customers, and then we slowly expand it out.
+
+157
+00:11:49,240 --> 00:11:50,980
+And this allows us to maintain that rate.
+
+158
+00:11:51,060 --> 00:11:52,120
+In fact, it will even faster.
+
+159
+00:11:52,680 --> 00:11:59,000
+We're talking about, hey, how can we push it out even quicker to our customer base instead of doing it like maybe once every other day?
+
+160
+00:11:59,000 --> 00:12:00,460
+Hey, can we do it every day?
+
+161
+00:12:00,580 --> 00:12:02,960
+How can we push this out faster and in a safer way?
+
+162
+00:12:03,600 --> 00:12:10,480
+Doing one of these things is good, but really to get the benefit, all four of these working together sort of maximizes that benefit.
+
+163
+00:12:10,700 --> 00:12:13,400
+But as we know, change can be tough.
+
+164
+00:12:13,940 --> 00:12:21,640
+How do we convince people, or is there a path that we can say, hey, like, go do it in this order, loosely speaking?
+
+165
+00:12:21,840 --> 00:12:22,840
+What does that look like?
+
+166
+00:12:22,900 --> 00:12:24,260
+Is that a thing, Bob?
+
+167
+00:12:24,460 --> 00:12:28,480
+Yeah, I mean, honestly, the easiest to get started with is feature flags.
+
+168
+00:12:29,200 --> 00:12:30,080
+Adopt them first.
+
+169
+00:12:30,380 --> 00:12:32,480
+I think that's definitely going to be the easiest.
+
+170
+00:12:32,660 --> 00:12:35,640
+You can start using the feature right now.
+
+171
+00:12:35,820 --> 00:12:37,200
+Either use Octopus or some other.
+
+172
+00:12:37,320 --> 00:12:41,200
+We'd love to use Octopus, but use whatever feature flagging service that you have out there.
+
+173
+00:12:41,320 --> 00:12:43,620
+If you already have something already working, start adopting that.
+
+174
+00:12:43,760 --> 00:12:49,240
+Because you don't really have to change a lot in terms of how you are branching.
+
+175
+00:12:49,440 --> 00:12:52,240
+You don't really have to change a lot in terms of how you are deploying.
+
+176
+00:12:52,840 --> 00:12:56,840
+Instead, what you're doing is you're changing how you're releasing the functionality to your user base.
+
+177
+00:12:57,000 --> 00:13:01,740
+And that's going to open up a whole bunch of different options and a whole bunch of different ideas.
+
+178
+00:13:02,220 --> 00:13:06,220
+And then from there, you're going to start saying, well, wow, we can actually push a lot faster.
+
+179
+00:13:06,340 --> 00:13:11,360
+I can start incrementally building my feature instead of pushing it all at once.
+
+180
+00:13:11,360 --> 00:13:14,920
+And so that really is what opens up trunk-based development in my mind.
+
+181
+00:13:15,600 --> 00:13:19,440
+And then from there, now we're deploying, we're committing much faster.
+
+182
+00:13:19,580 --> 00:13:20,620
+We're doing a lot more pull requests.
+
+183
+00:13:20,740 --> 00:13:23,300
+Well, we need to have a place where we can safely test this.
+
+184
+00:13:23,900 --> 00:13:24,300
+Okay.
+
+185
+00:13:24,440 --> 00:13:28,220
+Well, now this is when you start wanting to look at ephemeral environments.
+
+186
+00:13:29,000 --> 00:13:35,120
+And then after that, then it comes to, okay, well, now we want to deploy, we've pushed a lot of these changes and we're merging a lot.
+
+187
+00:13:35,420 --> 00:13:39,460
+Now we want to deploy every day, ideally, maybe even the middle of the day.
+
+188
+00:13:39,560 --> 00:13:41,640
+That's a bit much for some folks.
+
+189
+00:13:41,760 --> 00:13:56,900
+But then you can start looking at, okay, how can we start doing progressive delivery strategies, such as blue-green deployments or canary deployments or red-black deployments or the staging slots or whatever you want to do, whatever is offered by your particular tool or your platform that you have.
+
+190
+00:13:56,900 --> 00:14:02,960
+So it's kind of a, it is kind of almost like a pyramid where you kind of start with a foundation, which is feature flags.
+
+191
+00:14:03,100 --> 00:14:05,080
+And then from there, it kind of builds on top of one another.
+
+192
+00:14:05,500 --> 00:14:06,160
+Yeah, exactly.
+
+193
+00:14:06,320 --> 00:14:10,520
+I think feature flags unlock your ability to do all of the other things.
+
+194
+00:14:10,740 --> 00:14:15,320
+When you think about risk in software delivery, there's the chance of something happening.
+
+195
+00:14:15,940 --> 00:14:17,880
+And then there's the damage it causes.
+
+196
+00:14:18,660 --> 00:14:21,640
+And this set of practices operates against both of those.
+
+197
+00:14:22,000 --> 00:14:26,320
+So trunk-based development is reducing the probability that there will be a problem.
+
+198
+00:14:26,780 --> 00:14:35,180
+Feature flags can limit the blast radius of that because if you switch a feature flag on and it's not good, switch it back off again.
+
+199
+00:14:35,540 --> 00:14:40,800
+And ephemeral environments are helping you to reduce the probability because you can test it faster.
+
+200
+00:14:40,820 --> 00:14:43,200
+You don't have to wait and queue up for a shared environment.
+
+201
+00:14:43,700 --> 00:14:48,680
+Rolling deployments are a great way of finding out if there's a problem without it impacting every customer.
+
+202
+00:14:48,680 --> 00:14:50,000
+So it's reducing the blast radius.
+
+203
+00:14:50,000 --> 00:14:58,420
+So you're operating against the two sliders that are involved in risk, the probability and the blast radius of that change.
+
+204
+00:14:58,420 --> 00:15:05,060
+The worst thing you can do, which is what we see all the time, is you have a deployment that does go wrong.
+
+205
+00:15:05,360 --> 00:15:10,540
+And then people start slowing it down, thinking that that's going to help.
+
+206
+00:15:10,820 --> 00:15:17,760
+But that actually increases the probability of there being a problem because you're building up more and more change before you deploy it.
+
+207
+00:15:17,760 --> 00:15:20,840
+And it's making the blast radius bigger, right?
+
+208
+00:15:20,920 --> 00:15:22,360
+You're going to have a bigger impact to it.
+
+209
+00:15:22,360 --> 00:15:30,940
+So all of the practices of the past that try to manage risk by slowing things down actually do completely the opposite.
+
+210
+00:15:31,180 --> 00:15:34,460
+And that's why we're so strong in challenging that view.
+
+211
+00:15:34,800 --> 00:15:40,940
+Like the idea of a monthly change approval board setting the pace of your software delivery is such a bad idea.
+
+212
+00:15:40,940 --> 00:15:48,140
+And there's tons of research as well that also says this will actually make you less stable, less reliable.
+
+213
+00:15:48,880 --> 00:15:50,540
+You know, it's bad news.
+
+214
+00:15:50,760 --> 00:15:53,440
+That's why we want to kind of come all the way away from that.
+
+215
+00:15:53,680 --> 00:15:57,420
+You know, I couldn't help but think of an analogy, and it's a pretty morbid analogy.
+
+216
+00:15:57,420 --> 00:16:09,780
+But it's something that they teach in the military, which is when you're ambushed, the natural tendency of when you're ambushed is to turtle up, is to get into protective cover, and to fight back on the ambush.
+
+217
+00:16:10,080 --> 00:16:12,520
+But that is the thing that's actually going to kill you.
+
+218
+00:16:12,680 --> 00:16:14,760
+That's the thing that's the worst option.
+
+219
+00:16:15,000 --> 00:16:18,700
+The best way to get out of an ambush is what they call get off the X.
+
+220
+00:16:18,900 --> 00:16:21,500
+The best way out is through, is to go through as fast.
+
+221
+00:16:21,620 --> 00:16:23,200
+Basically, we've got to get out of this.
+
+222
+00:16:23,720 --> 00:16:31,180
+So, to your point of, well, we want to slow down, we want to, quote unquote, turtle up, because it's a natural reactive, like you want to protect yourself.
+
+223
+00:16:32,200 --> 00:16:34,060
+That's just not going to work, honestly.
+
+224
+00:16:34,600 --> 00:16:53,100
+And the other advantage of feature flags, and this is something that I thought was really interesting that I didn't think of until I saw an action, especially once you started combining it with trunk-based development, which is how you can incrementally build the feature and get to a point where you can then start releasing it to, say, your internal people first.
+
+225
+00:16:53,520 --> 00:16:57,600
+And then your alpha customers, and then you can start doing it to your beta customers.
+
+226
+00:16:58,120 --> 00:17:02,220
+And you can even have alpha and beta customers who can offer you this feedback.
+
+227
+00:17:02,560 --> 00:17:05,220
+So, for example, we released Platform Hub.
+
+228
+00:17:06,200 --> 00:17:09,020
+I think it was back in late or mid-2025.
+
+229
+00:17:09,280 --> 00:17:10,000
+I can't remember.
+
+230
+00:17:10,080 --> 00:17:13,880
+The reason why I can't remember all that well is because I had access to it for so long.
+
+231
+00:17:14,000 --> 00:17:17,940
+I had access to it in February, and I think we released it in September of 2025.
+
+232
+00:17:18,620 --> 00:17:28,600
+And so, because we turned on the feature flag just for me and my instance, and then we started doing it for other people as well, and I could start offering feedback, meaningful feedback right away.
+
+233
+00:17:28,860 --> 00:17:30,320
+This isn't working because of this.
+
+234
+00:17:30,420 --> 00:17:31,580
+This isn't working because of this.
+
+235
+00:17:31,880 --> 00:17:36,400
+And I could see the feature getting built over time where they fixed bugs, they added functionality.
+
+236
+00:17:36,400 --> 00:17:42,060
+And then it got to a point of, okay, specifically with process templates, this looks good.
+
+237
+00:17:42,200 --> 00:17:44,680
+Let's give this out to our user base now.
+
+238
+00:17:45,520 --> 00:17:49,800
+And when we turned on the flag, it was such an almost non-event.
+
+239
+00:17:49,980 --> 00:17:54,120
+And that's actually the ideal scenario for deployment is it's not a big production.
+
+240
+00:17:54,400 --> 00:18:00,020
+It's not a we're going to bring a bunch of people in and order a whole bunch of pizza and hope for the best.
+
+241
+00:18:00,360 --> 00:18:01,620
+It's a I pushed a button.
+
+242
+00:18:01,960 --> 00:18:02,400
+Okay.
+
+243
+00:18:02,580 --> 00:18:03,420
+Well, that was neat.
+
+244
+00:18:05,680 --> 00:18:06,840
+I guess that's the end.
+
+245
+00:18:06,840 --> 00:18:18,160
+And so, yeah, that to me is really kind of a very telling experience in terms of what we really want all of our customers to get to, not just our customers, but everyone to get to in delivering software.
+
+246
+00:18:18,360 --> 00:18:24,720
+I'm sure this will be a running theme in weeks ahead, but I think we've reached that point, Steve.
+
+247
+00:18:25,440 --> 00:18:28,580
+Can you enlighten us with what is the question of the week?
+
+248
+00:18:28,820 --> 00:18:29,940
+I don't know if it'll be enlightening.
+
+249
+00:18:30,020 --> 00:18:32,940
+I hope you'll enlighten me by answering the question of the week.
+
+250
+00:18:32,940 --> 00:18:39,480
+Like when we need to get changes from our developing machines into production, we want to do that more often.
+
+251
+00:18:39,540 --> 00:18:48,940
+And we're going to come across loads of objections to that, mostly from outside of the team, whether that's compliance or security or business people that are just scared of what happens when we deploy.
+
+252
+00:18:49,520 --> 00:18:51,220
+How do we overcome those objections?
+
+253
+00:18:51,720 --> 00:19:02,020
+You know, that's that's always been a interesting thing because I remember I was telling my business owner, this is back when I was a developer for a loan origination system.
+
+254
+00:19:02,020 --> 00:19:08,260
+I told my business owner, my dream is to be able to deploy multiple times a week to production.
+
+255
+00:19:08,760 --> 00:19:16,960
+And the look on her face was sheer abject terror because she's thinking about the past.
+
+256
+00:19:17,280 --> 00:19:24,920
+And I can't help it because, yes, it was at that point is a total disaster.
+
+257
+00:19:24,920 --> 00:19:28,160
+It was multiple, multiple hour deployments.
+
+258
+00:19:28,460 --> 00:19:33,960
+It took us every single time we did a deployment as an emergency fix after that.
+
+259
+00:19:34,140 --> 00:19:37,820
+And so honestly, it's in my mind, it's a couple of things.
+
+260
+00:19:38,000 --> 00:19:40,060
+It's the first thing is do it incrementally.
+
+261
+00:19:40,300 --> 00:19:43,020
+Don't try to, quote unquote, eat the elephant in one bite.
+
+262
+00:19:43,220 --> 00:19:45,800
+You know, you have to eat the elephant, you know, one small bite at a time.
+
+263
+00:19:46,380 --> 00:19:53,400
+The second thing is track your stats, record everything and be able to show the receipts.
+
+264
+00:19:53,540 --> 00:20:03,440
+They go, OK, since we've increased our since we've automated, we solve these problems and we've increased our deployment frequency from once a quarter to now once a month.
+
+265
+00:20:03,980 --> 00:20:06,900
+Here is how often we have an emergency fix now.
+
+266
+00:20:06,900 --> 00:20:13,040
+And when you show them, it's like, well, before we had an emergency fix is like 90, 95% of the time.
+
+267
+00:20:14,340 --> 00:20:17,460
+Now it's less than 1% of the time.
+
+268
+00:20:18,300 --> 00:20:19,540
+That's a pretty big change.
+
+269
+00:20:19,720 --> 00:20:20,780
+I mean, that's a noticeable change.
+
+270
+00:20:20,880 --> 00:20:23,160
+Then people start starting to, they start to trust.
+
+271
+00:20:23,280 --> 00:20:25,280
+They go, OK, they have an idea.
+
+272
+00:20:25,400 --> 00:20:26,860
+They have a handle on all the problems.
+
+273
+00:20:27,260 --> 00:20:29,320
+Yeah, like I'm going to double down.
+
+274
+00:20:29,500 --> 00:20:35,640
+I would probably say me and my friend Bob about 15 minutes ago in this episode where we looked at the data.
+
+275
+00:20:35,640 --> 00:20:36,720
+This isn't a you problem.
+
+276
+00:20:36,880 --> 00:20:41,240
+This is a math problem where you start to ramp up that volume of change.
+
+277
+00:20:41,760 --> 00:20:46,980
+We know what's going to happen if you keep doing what you've been doing and delivering software the way you've been delivering software.
+
+278
+00:20:47,120 --> 00:20:52,500
+If you have five incidents per month and you 4X your volume of change, hey, now you've got 20.
+
+279
+00:20:52,860 --> 00:20:53,600
+Good luck.
+
+280
+00:20:53,920 --> 00:20:59,040
+So that's really just the reality of what the data we can see is showing.
+
+281
+00:20:59,420 --> 00:21:02,460
+But to Bob, it'll probably be more powerful if they see that in their own data.
+
+282
+00:21:02,460 --> 00:21:03,640
+They'll take action then.
+
+283
+00:21:03,800 --> 00:21:10,440
+But you would hope most people wouldn't wait to see that and kind of can work the math themselves out that that's where it's going.
+
+284
+00:21:10,640 --> 00:21:13,300
+But opinions, objections, call them whatever you want.
+
+285
+00:21:13,420 --> 00:21:16,160
+They probably weren't going to stack up too long against data.
+
+286
+00:21:16,340 --> 00:21:17,440
+It's recency bias.
+
+287
+00:21:17,660 --> 00:21:21,340
+I mean, people, when you have a lot of failures all at once, you just can't help yourself.
+
+288
+00:21:21,640 --> 00:21:28,260
+Yeah, there's a real strong influence of past trauma on how an organization responds to this idea.
+
+289
+00:21:28,260 --> 00:21:29,720
+The data definitely helps.
+
+290
+00:21:30,440 --> 00:21:32,620
+It also helps sometimes as developers.
+
+291
+00:21:32,820 --> 00:21:36,080
+We can be a bit too factual with data and it doesn't work.
+
+292
+00:21:36,220 --> 00:21:39,700
+We have to bear in mind there's a lot of emotion involved in this as well.
+
+293
+00:21:39,860 --> 00:21:42,820
+I like to identify the person who's getting the phone calls.
+
+294
+00:21:43,480 --> 00:21:52,520
+If they're phoning up your CTO and complaining, if customers are phoning them, making their life difficult, if you can stop that from happening, that's going to be a huge improvement.
+
+295
+00:21:52,780 --> 00:21:52,840
+Right.
+
+296
+00:21:52,840 --> 00:21:53,940
+They're going to notice that.
+
+297
+00:21:54,520 --> 00:21:56,880
+So add the emotional part to that as well.
+
+298
+00:21:57,100 --> 00:22:03,000
+Make it so that when you deploy, it's like a non-event, right?
+
+299
+00:22:03,160 --> 00:22:05,400
+No phones ringing, no one panicking.
+
+300
+00:22:05,680 --> 00:22:13,640
+If something does go wrong, practice handling that in a way that's super calm so that that fault doesn't seem as traumatic.
+
+301
+00:22:13,640 --> 00:22:29,660
+And just make sure that you have a really good view on how you can easily deploy the software, whether that's the version being deployed accurately the first time, or if it's you redeploying a previous version to kind of back away from the new version.
+
+302
+00:22:29,860 --> 00:22:35,120
+And make sure you've got some good monitoring there so you know it's broken before anyone else does.
+
+303
+00:22:35,120 --> 00:22:45,720
+And once you do that, deployments to people outside of the development team do become super boring, and that's when they are more willing to press the button more often.
+
+304
+00:22:45,720 --> 00:22:47,100
+Because they're like, yeah, it's fine.
+
+305
+00:22:47,160 --> 00:22:48,140
+Deployments are not a problem.
+
+306
+00:22:48,400 --> 00:22:49,020
+Do it more.
+
+307
+00:22:49,060 --> 00:22:49,560
+I don't care.
+
+308
+00:22:49,980 --> 00:22:50,800
+That's the dream.
+
+309
+00:22:51,320 --> 00:22:51,700
+Okay.
+
+310
+00:22:51,880 --> 00:22:52,160
+Super.
+
+311
+00:22:52,540 --> 00:22:53,240
+Thank you.
+
+312
+00:22:53,360 --> 00:22:54,580
+We will leave it there.
+
+313
+00:22:54,780 --> 00:22:56,760
+Thank you, everybody, for joining us today.
+
+314
+00:22:57,520 --> 00:22:58,340
+Let us know.
+
+315
+00:22:58,440 --> 00:23:01,080
+Are you starting to experiment or go down this path?
+
+316
+00:23:01,080 --> 00:23:09,460
+We will, as I say, start exploring the other 19 things over the next few weeks, and I'm sure we'll revisit the four that we touched on today.
+
+317
+00:23:09,640 --> 00:23:15,580
+If you enjoyed this episode, please subscribe on YouTube or find us on your audio podcast of choice.
+
+318
+00:23:15,780 --> 00:23:17,180
+Search for Software Delivered.
+
+319
+00:23:17,240 --> 00:23:19,140
+We are no longer continuously delivered.
+
+320
+00:23:20,020 --> 00:23:20,340
+Yeah.
+
+321
+00:23:20,520 --> 00:23:22,960
+Happy deployments, and we will see you in the next one.
+
+322
+00:23:23,820 --> 00:23:24,460
+See you later, everyone.
+
+323
+00:23:24,920 --> 00:23:25,260
+Bye-bye.
+
+324
+00:23:26,940 --> 00:23:27,820
+Bye-bye.
+
+325
+00:23:28,020 --> 00:23:30,460
+Bye-bye.
+
+326
+00:23:31,080 --> 00:23:36,880
+Bye-bye.
+
