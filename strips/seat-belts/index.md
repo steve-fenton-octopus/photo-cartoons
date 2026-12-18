@@ -1,8 +1,6 @@
 # Seat belts
 
-<a href="portrait.png"><img src="portrait.png" width="300"></a>
-
-Images: `portrait.png` (portrait, 4 panels stacked) and `square.png` (2x2 grid).
+<a href="portrait.png"><img src="portrait.png" width="300"></a> <a href="square.png"><img src="square.png" width="300"></a>
 
 ## Example social post
 
