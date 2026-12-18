@@ -1,6 +1,6 @@
 # Seat belts
 
-![Photo comic. Bob: "When cars got faster, we added seat belts and airbags." Steve: "AI made our code four times faster." Bob, scratching his head: "So what did we add?" Steve, deadpan: "A second change approval board."](portrait.png)
+<a href="portrait.png"><img src="portrait.png" width="300"></a>
 
 Images: `portrait.png` (portrait, 4 panels stacked) and `square.png` (2x2 grid).
 

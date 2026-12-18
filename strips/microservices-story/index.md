@@ -1,6 +1,6 @@
 # Microservices story
 
-![Photo comic. Steve: "A team spent a ton migrating to microservices, but had to deploy each service in a specific order." Bob, scratching his head: "That's not microservices. That's just hiding your monolithic code across lots of repositories."](portrait.png)
+<a href="portrait.png"><img src="portrait.png" width="300"></a> <a href="square.png"><img src="square.png" width="300"></a>
 
 Image: `portrait.png` (portrait, 4 panels stacked).
 
