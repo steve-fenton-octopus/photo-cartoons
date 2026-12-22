@@ -2,7 +2,7 @@
 
 Poses to capture with each co-host (Steve, Bob and Tony) to grow the photo library. Items marked ★ are needed by strips already in `ideas/`.
 
-Name files `<person>-<expression>.png`, for example `tony-deadpan.png`, in `photo-library/<person>/`.
+Name files `<person>-<expression>.png`, for example `tony-deadpan.png`, in `photo-library/<yyyy-mm>/<person>/` for the session they come from. Older shots in a different outfit are in `photo-library/archive/<person>/`; both sets can be mixed in a strip.
 
 ## Capture tips
 
@@ -15,9 +15,13 @@ Name files `<person>-<expression>.png`, for example `tony-deadpan.png`, in `phot
 
 ## Already in the library
 
-- **Bob:** arms raised, fists, fists serious, head scratch, smile, smile light.
-- **Steve:** speaking, two fingers pointing down, pointing down at invisible object, holding large invisible object, hand waving, laughing, cheeky.
-- **Tony:** nothing yet. He's the priority: every pose below is needed.
+- **Archive** (`archive/`, earlier outfits):
+  - **Bob:** arms raised, fists, fists serious, head scratch, smile, smile light.
+  - **Steve:** speaking, two fingers pointing down, pointing down at invisible object, holding large invisible object, hand waving, laughing, cheeky.
+- **2026-12** (`2026-12/`, from the 2026-12-10 episode):
+  - **Bob:** awkward grimace, confused head tilt, enthusiastic, explaining hands, explaining open palms, eyes closed smile, facepalm, fists up, grinning, hand over mouth, knowing smile, laughing, laughing hard, looking up, pondering, ranting, side glance, skeptical, thinking, unconvinced, waving goodbye, waving hello, worried.
+  - **Steve:** alarmed, confused head tilt, fingers pinched, hand high, hand low, incredulous, leaning in, palm raised, raised eyebrows, side glance, skeptical, waving goodbye, wise finger raised.
+  - **Tony:** bashful smile, explaining calmly, eyes closed, grinning, head tilt, laughing, leaning laughing, looking away, smiling, smirk, speaking, surprised, trying not to laugh, waving goodbye. He still needs every silent reaction shot below.
 
 ## Reactions (listening, mouth closed)
 

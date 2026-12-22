@@ -2,22 +2,22 @@
   "output": "strips/seat-belts/portrait.png",
   "panels": [
     {
-      "image": "photo-library/bob/bob-arms-raised.png",
+      "image": "photo-library/archive/bob/bob-arms-raised.png",
       "caption": "When cars got faster, we added seat belts and airbags",
       "focus": 0.5
     },
     {
-      "image": "photo-library/steve/steve-holding-large-invisible-object.png",
+      "image": "photo-library/archive/steve/steve-holding-large-invisible-object.png",
       "caption": "AI made our code four times faster",
       "focus": 0.45
     },
     {
-      "image": "photo-library/bob/bob-head-scratch.png",
+      "image": "photo-library/archive/bob/bob-head-scratch.png",
       "caption": "So what did we add?",
       "focus": 0.5,
       "patches": [
         {
-          "from": "photo-library/bob/bob-smile.png",
+          "from": "photo-library/archive/bob/bob-smile.png",
           "box": [
             2550,
             190,
@@ -28,7 +28,7 @@
       ]
     },
     {
-      "image": "photo-library/steve/steve-cheeky.png",
+      "image": "photo-library/archive/steve/steve-cheeky.png",
       "caption": "A second change approval board",
       "focus": 0.5
     }

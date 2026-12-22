@@ -2,29 +2,29 @@
   "output": "strips/microservices-story/portrait.png",
   "panels": [
     {
-      "image": "photo-library/steve/steve-speaking.png",
+      "image": "photo-library/archive/steve/steve-speaking.png",
       "caption": "I spoke to a team that spent a ton of money migrating to microservices",
       "focus": 0.45
     },
     {
-      "image": "photo-library/steve/steve-two-fingers-pointing-down.png",
+      "image": "photo-library/archive/steve/steve-two-fingers-pointing-down.png",
       "caption": "But each time they deployed, they had to do each service in a specific order",
       "focus": 0.45,
       "patches": [
-        {"from": "photo-library/steve/steve-pointing-down-invisible-object.png", "box": [0, 60, 3680, 145]},
-        {"from": "photo-library/steve/steve-pointing-down-invisible-object.png", "box": [2620, 190, 3580, 410]}
+        {"from": "photo-library/archive/steve/steve-pointing-down-invisible-object.png", "box": [0, 60, 3680, 145]},
+        {"from": "photo-library/archive/steve/steve-pointing-down-invisible-object.png", "box": [2620, 190, 3580, 410]}
       ]
     },
     {
-      "image": "photo-library/bob/bob-head-scratch.png",
+      "image": "photo-library/archive/bob/bob-head-scratch.png",
       "caption": "That's not microservices",
       "focus": 0.5,
       "patches": [
-        {"from": "photo-library/bob/bob-smile.png", "box": [2550, 190, 3600, 410]}
+        {"from": "photo-library/archive/bob/bob-smile.png", "box": [2550, 190, 3600, 410]}
       ]
     },
     {
-      "image": "photo-library/bob/bob-smile-light.png",
+      "image": "photo-library/archive/bob/bob-smile-light.png",
       "caption": "That's just hiding your monolithic code across lots of repositories",
       "focus": 0.5
     }

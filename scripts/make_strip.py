@@ -9,13 +9,13 @@ Spec:
   "width": 1080, "height": 1920, "gutter": 10,      # optional
   "panels": [
     {
-      "image": "photo-library/bob/bob-arms-raised.png",
+      "image": "photo-library/archive/bob/bob-arms-raised.png",
       "caption": "When cars got faster...",
       "focus": 0.45,   # optional: vertical centre of the crop, 0 = top, 1 = bottom
       "focus_x": 0.5,  # optional: horizontal centre of the crop
       "zoom": 1.0,     # optional: >1 crops in tighter
       "patches": [     # optional: cover UI overlays with the same region of a clean shot
-        {"from": "photo-library/bob/bob-smile.png", "box": [2550, 190, 3600, 410]}
+        {"from": "photo-library/archive/bob/bob-smile.png", "box": [2550, 190, 3600, 410]}
       ]
     }
   ]
