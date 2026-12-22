@@ -1,0 +1,38 @@
+{
+  "output": "strips/devops-is-dead/portrait.png",
+  "panels": [
+    {
+      "image": "photo-library/2026-12/bob/bob-explaining-hands.png",
+      "caption": "I've been reading the latest DevOps research...",
+      "focus": 0.45
+    },
+    {
+      "image": "photo-library/2026-12/steve/steve-wise-finger-raised.png",
+      "caption": "DevOps is dead!",
+      "focus": 0.55,
+      "square": {
+        "focus_x": 0.42
+      }
+    },
+    {
+      "image": "photo-library/2026-12/bob/bob-confused-head-tilt.png",
+      "caption": "So dev and ops shouldn't collaborate any more?",
+      "focus": 0.4
+    },
+    {
+      "image": "photo-library/2026-12/steve/steve-alarmed.png",
+      "caption": "No! Every time they do, they come up with more improvement ideas",
+      "focus": 0.6
+    }
+  ],
+  "variants": [
+    {
+      "name": "square",
+      "output": "strips/devops-is-dead/square.png",
+      "width": 1080,
+      "height": 1080,
+      "columns": 2,
+      "font_size": 30
+    }
+  ]
+}
